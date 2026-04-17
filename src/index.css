@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400&family=Poppins:wght@700&display=swap');
+
+:root {
+  --cor-fundo: #070d20;
+  --cor-texto: #f1f3fb;
+  --cor-texto-suave: #b6bfd7;
+  --cor-destaque: #ffd198;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Lora', serif;
+  background: radial-gradient(circle at top right, #1b2958 0%, #070d20 36%, #060915 100%);
+  color: var(--cor-texto);
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
